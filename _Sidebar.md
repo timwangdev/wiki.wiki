@@ -1,0 +1,1 @@
+The is a example footer.
